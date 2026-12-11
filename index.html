@@ -75,11 +75,13 @@ butterfly: true
 <!-- News -->
 <section class="section" id="lab-news">
   <h2>News</h2>
-  <ul class="news">
+  <div class="scroll-window news-window" role="region" aria-label="Lab news" tabindex="0">
+  <ul class="news-feed">
     {% for item in site.data.news %}
-    <li><span class="date">{{ item.date }}</span> {{ item.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>
+    <li><span style="color:var(--accent);">{{ item.date }}: </span> {{ item.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>
     {% endfor %}
   </ul>
+  </div>
 </section>
 
 
