@@ -1,0 +1,22 @@
+title: Environmental Policy Lab
+url: https://epl.milliechapman.info
+markdown: kramdown
+
+# Each file in _members/ becomes a page at /members/<file-name>.html
+# and a card in the People section of the home page.
+collections:
+  members:
+    output: true
+    permalink: /members/:name.html
+
+defaults:
+  - scope:
+      path: ""
+      type: members
+    values:
+      layout: member
+
+exclude:
+  - README.md
+  - CONTRIBUTING.md
+  - .github

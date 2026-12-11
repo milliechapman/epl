@@ -1,0 +1,23 @@
+---
+layout: default
+---
+<section class="hero">
+  <img class="avatar" src="/assets/img/members/{{ page.photo }}" alt="{{ page.name }}"/>
+  <div>
+    <h1>{{ page.name }}</h1>
+    <p>{{ page.role }} · Environmental Policy Lab · ETH Zürich
+      {% if page.website %}<br><a href="{{ page.website }}" target="_blank" rel="noopener">Website</a>{% endif %}
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <h2>About</h2>
+  {% assign bio = content | strip %}
+  {% if bio == "" %}
+    <p>More information coming soon!</p>
+  {% else %}
+    {{ content }}
+  {% endif %}
+  <p><a href="/#people">← Back to People</a></p>
+</section>

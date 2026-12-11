@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{{ page.name | default: site.title }}</title>
+  <link rel="canonical" href="{{ page.link }}">
+  <meta http-equiv="refresh" content="0; url={{ page.link }}">
+  <script>location.replace("{{ page.link }}" + location.hash);</script>
+</head>
+<body>
+  <p>This page has moved to <a href="{{ page.link }}">{{ page.link }}</a>.</p>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+<link rel="stylesheet" href="/assets/css/style.css"/>
+</head>
+
+<body id="top">
+<div class="container">
+
+<header class="topbar">
+  <div>
+    <strong><a href="https://milliechapman.info/" class="brand">Millie Chapman</a></strong>
+  </div>
+  <nav class="nav">
+    <a href="/" class="nav-lab has-logo">
+      <img class="nav-lab-logo" src="/assets/img/Logo-Environmental-Policy-Group-green.svg" alt="" aria-hidden="true"/>
+      <div class="nav-lab-text">
+        <strong>Environmental Policy Lab</strong>
+        <span>@ ETH Zürich</span>
+      </div>
+    </a>
+  </nav>
+</header>
+
+{{ content }}
+
+</div>
+<footer style="text-align:center; color:var(--muted); font-size:0.98em; margin-top:40px; margin-bottom:10px;">
+  &copy; {{ site.time | date: "%Y" }} Millie Chapman <br>
+  visit the Environmental Policy Lab at <a href="https://epl.ethz.ch" style="color:var(--link);text-decoration:underline;">epl.ethz.ch</a><br>
+  <span style="color:#e84a9b; font-size:0.9em;">stay curious &amp; have fun </span>
+</footer>
+
+{% if page.butterfly %}
+<img src="/assets/img/butterfly.svg" alt="" aria-hidden="true" style="position:fixed; bottom:0; right:0; width:320px; height:auto; opacity:0.18; pointer-events:none; z-index:10;" />
+{% endif %}
+</body>
+</html>
